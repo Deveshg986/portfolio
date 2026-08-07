@@ -71,7 +71,7 @@ export default function Contact() {
               >
                 <FaLinkedin className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" />
                 <span className="text-xs font-semibold text-slate-800 dark:text-slate-200 truncate group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                  linkedin.com/in/devesh-gawas
+                  Linkedin
                 </span>
               </a>
 

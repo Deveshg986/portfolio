@@ -48,25 +48,25 @@ export default function About() {
     {
       icon: <FolderGit2 className="w-5 h-5 text-purple-600 dark:text-purple-400" />,
       label: "Projects",
-      title: "15+",
+      title: `${PORTFOLIO_DATA.projects.length}+`,
       subtitle: "Completed",
     },
     {
       icon: <Award className="w-5 h-5 text-amber-500 dark:text-amber-400" />,
       label: "Certifications",
-      title: "7+",
+      title: `${PORTFOLIO_DATA.certificates.length}+`,
       subtitle: "Earned",
     },
     {
       icon: <BookOpen className="w-5 h-5 text-cyan-600 dark:text-cyan-400" />,
       label: "Currently Learning",
-      title: "Advanced AI, System Design, and Cloud Technologies",
+      title: `${PORTFOLIO_DATA.about.cards[6].title}`,
       subtitle: "",
     },
     {
       icon: <Target className="w-5 h-5 text-blue-500 dark:text-blue-400" />,
       label: "Goal",
-      title: "To build impactful products and solve real-world problems.",
+      title: `${PORTFOLIO_DATA.about.cards[7].title}`,
       subtitle: "",
     },
   ];

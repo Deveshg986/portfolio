@@ -42,6 +42,7 @@ export default function Hero() {
             {/* Headline */}
             <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.1]">
               Hi, I&apos;m{" "}
+              <br />
               <span className="bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-600 dark:from-blue-400 dark:via-blue-300 dark:to-indigo-400 bg-clip-text text-transparent">
                 Devesh Gawas
               </span>
